@@ -1,0 +1,13 @@
+# Optional: recreate a clean env if _lzma / lzma DLL errors persist.
+# conda env create -f environment.yml
+# Then install CUDA PyTorch from https://pytorch.org/get-started/locally/ into this env,
+# then: pip install ultralytics opencv-python
+name: yolo11pose
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - xz
+  - pillow
+  - pip
