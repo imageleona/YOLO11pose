@@ -1,0 +1,18 @@
+# Video files
+*.mp4
+
+# Model weights
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac junk
+.DS_Store
+
+# Runs/output folders
+runs/
+
+# Conda environment (too large for git)
+*.yml
